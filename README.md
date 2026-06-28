@@ -1,1 +1,6 @@
 # CS-320
+Throughout this project, I learned that making sure software is functional and secure requires careful planning, testing, and reviewing code. I used unit testing to verify that each class worked correctly and handled both normal and invalid inputs. I also followed the project requirements by validating data, limiting field lengths, checking for null values, and preventing invalid objects from being created. These steps helped improve the reliability and security of the application.
+
+I interpreted user needs by reading the project requirements and turning them into features within the program. For example, I made sure contact, task, and appointment IDs were unique and could not be changed after creation. I also added validation to ensure users could not enter invalid information. Focusing on the user's requirements helped me build software that met the expected functionality.
+
+When designing software, I like to break the project into smaller pieces and work on one part at a time. I start by understanding the requirements, then create classes that each have a specific responsibility. After writing the code, I test each part to make sure it works before moving on. This project showed me that planning, writing clean code, and testing throughout development make it easier to build reliable software and fix problems when they occur.
